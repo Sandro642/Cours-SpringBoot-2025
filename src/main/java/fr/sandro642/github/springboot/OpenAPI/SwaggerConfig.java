@@ -29,7 +29,8 @@ public class SwaggerConfig {
                                 .url("https://opensource.org/licenses/MIT")))
                 .servers(Arrays.asList(
                         new Server().url("http://localhost:8080").description("Serveur de développement"),
-                        new Server().url("https://api.monsite.com").description("Serveur de production")
+                        new Server().url("https://api.monsite.com").description("Serveur de production"),
+                        new Server().url("https://post-prod.systemsolutiongroup.xyz").description("Serveur Post Prod"),
                 ));
     }
 }
